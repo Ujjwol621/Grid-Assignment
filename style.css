@@ -15,36 +15,75 @@ header a {
 }
 
 .logo {
-  /* border: 2px solid black; */
+  /* border: 2px solid rgb(245, 44, 44); */
   display: flex;
-  /* justify-content: space-between; */
   font-size: 24px;
-  align-content: center;
-  gap: 20px;
+  justify-content: baseline;
+  align-items: center;
 }
 
-.logo-icon img {
+.logo-title a {
+  /* border: 2px solid black; */
+  border-radius: 7px;
+  color: rgb(0, 0, 0);
+}
+
+.logo img {
+  /* border: 3px solid black; */
   width: 50px;
-  height: 40px;
+  height: 50px;
 }
-
 .nav-bar {
   /* border: 2px solid black; */
   display: flex;
-  justify-content: space-between;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
   font-size: 20px;
 }
 
+.categories {
+  /* background-color: black; */
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 7px;
+  padding: 5px 25px 5px 10px; /* The '25px' is the gap for the arrow */
+  font-size: 18px;
+  cursor: pointer;
+  outline: none;
+  
+  /* 1. Hide the giant default browser arrow */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  /* 2. Add a custom small arrow as a background image */
+  background-image: url("https://icons.veryicon.com/png/o/miscellaneous/small-monochrome-icon/drop-down-arrow-4.png");
+  background-repeat: no-repeat;
+  
+  /* 3. Position the arrow closer (Change '18px' to move it left/right) */
+  background-position: right 5px center; 
+  background-size: 18px;
+}
+
+/* The wrapper to hold the black background */
+.select-wrapper {
+  background-color: black;
+  display: inline-block;
+  border-radius: 7px;
+  padding: 5px;
+}
 .login-signup {
   /* border: 2px solid black; */
   display: flex;
-  font-size: 22px;
+  font-size: 20px;
   justify-content: end;
+  align-items: center;
   gap: 20px;
 }
 
 .sign-up a {
-  border: 2px solid black;
+  /* border: 2px solid black; */
   padding: 5px;
   background-color: black;
   border-radius: 7px;
@@ -52,13 +91,13 @@ header a {
 }
 
 .sign-up a:hover {
-  background-color: rgb(18, 17, 17);
-  color: rgb(197, 111, 111);
+  background-color: rgb(241, 209, 32);
+  color: rgb(0, 0, 0);
   transition: 0.3s;
 }
 
 .bg-img {
-  border: 3px solid black;
+  /* border: 3px solid black; */
   border-radius: 20px;
   width: 100%;
   height: 500px;
@@ -90,6 +129,9 @@ header a {
 }
 
 .blog-title {
+  /* border: 2px solid black; */
+  align-content: center;
+  justify-content: baseline;
   margin-left: 50px;
   margin-right: 50px;
   margin-top: 50px;
@@ -97,7 +139,7 @@ header a {
 
 .boxes {
   /* border: 2px solid black; */
-  height: 1500px;
+  height: 1400px;
   margin-left: 50px;
   margin-right: 50px;
   display: grid;
@@ -106,7 +148,6 @@ header a {
   gap: 40px;
 }
 
-
 .box {
   /* border: 2px solid black; */
   width: 100%;
@@ -114,32 +155,156 @@ header a {
   border-radius: 20px;
 }
 
-.box-image img {
+.boxes img {
+  /* border: 3px solid yellow; */
   width: 100%;
-  height: 70%;
+  height: 55%;
   border-radius: 20px;
 }
 
+.profile-logo {
+  /* border: 2px solid black; */
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  /* margin-top: 20px; */
+}
+
+.profile-logo img {
+  /* border: 3px solid black; */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.load-more-section {
+  /* border: 2px solid black; */
+  margin-top: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  display: flex;
+  justify-content: center;
+}
+
 .load-more {
-  border: 2px solid black;
+  /* border: 2px solid black; */
   padding: 10px;
-  background-color: black;
+  background-color: rgb(0, 0, 0);
   color: white;
   border-radius: 7px;
   font-size: 18px;
-  margin-top: 50px;
-  margin-left: 50%
 }
 
 footer {
   border: 3px solid black;
   border-radius: 20px;
   height: 500px;
-  background-color: black       ;
+  background-color: black;
   color: white;
-  align-content: end;
   line-height: 0.5;
   margin-left: 20px;
   margin-right: 20px;
   margin-top: 50px;
+}
+
+.footer-title {
+  /* border: 2px solid rgb(229, 225, 225); */
+  text-align: center;
+  height: auto;
+  margin-top: 30px;
+}
+
+.footer-btn {
+  /* border: 2px solid rgb(229, 225, 225); */
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.footer-btn button {
+  border: 2px solid rgb(191, 191, 191);
+  padding: 10px;
+  background-color: rgb(0, 0, 0);
+  color: rgb(236, 229, 229);
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.footer-btn button:hover {
+  background-color: rgb(241, 209, 32);
+  color: rgb(0, 0, 0);
+  transition: 0.3s;
+}
+.footer-links {
+  /* border: 2px solid rgb(229, 225, 225); */
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  margin: 30px;
+  gap: 20px;
+}
+
+.box1 {
+  /* border: 2px solid rgb(191, 191, 191); */
+  height: 220px;
+
+}
+
+.box1 h3 {
+  text-align: center;
+  margin-top: 20px;
+  color: rgb(214, 204, 64)
+}
+
+.box1 ul{
+  /* border: 2px solid rgb(191, 191, 191); */
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  justify-items: baseline;
+  gap: 20px;
+}
+
+.box1 ul li a {
+  text-decoration: none;
+  color: rgb(236, 229, 229);
+  text-align: center;
+  /* border: 2px solid rgb(191, 191, 191); */
+  width: 100%;
+  padding: 10px;
+}
+.copyright {
+  /* border: 2px solid rgb(191, 191, 191); */
+  margin-top: 40px;
+  margin-right: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.copyright-logo{
+  /* border: 2px solid rgb(191, 191, 191); */
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+.copyright-logo img {
+  /* border: 2px solid rgb(191, 191, 191); */
+  width: 60px;
+  height: 55px;
+  margin-left: 10px;
+}
+
+.copyright-title a {
+  /* border: 2px solid rgb(191, 191, 191); */
+  color: rgb(236, 229, 229);
+  font-size: 23px;
+  text-decoration: none;
+}
+
+.copyright p {
+  /* border: 2px solid rgb(191, 191, 191); */
+  color: rgb(236, 229, 229);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+
 }
